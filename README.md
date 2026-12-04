@@ -4,9 +4,9 @@
 
 # Louise Charlotte 👋
 
-**`Front End Developer and life long learner`**
+**` lifelong learner`**
 
-I'm a front end developer and software engineer, I also work on UX / UI. I build projects here that help develop my skills, and I also share examples for others looking to develop their own. I have worked in both the tech and HR environments for some of the largest companies in the industry leading projects such as wesbite integration, cloud cost review and UX testing. 
+I work in AI privacy research. I build projects here that help develop my skills, and I also share examples for others looking to develop their own. I have worked for some of the largest companies in the industry on leading projects in AI safety, privacy, and workforce security. 
 
 <div id="badges">
   <a href="https://www.linkedin.com/in/charlottemackin/" target="_blank">
